@@ -1,0 +1,53 @@
+<linkage2>
+	<program zoom="0.769231" xoffset="-22" yoffset="178" scalefactor="1.000000" units="Millimeters" backgroundtransparency="0.000000" backgroundscale="1.000000" xgrid="" ygrid=""/>
+	<connector id="0" selected="false" layer="16" x="-235.500000" y="75.590551" anchor="true" color="16711680" usercolor="false"/>
+	<connector id="6" selected="false" layer="16" x="-235.498583" y="-321.259843" anchor="true" input="true" rpm="0.000000" color="16744448" usercolor="false"/>
+	<connector id="12" selected="false" layer="16" x="-235.498583" y="-175.772259" color="223719" usercolor="false"/>
+	<connector id="13" selected="true" layer="16" x="-130.285827" y="-23.400000" color="13123648" usercolor="false"/>
+	<connector id="14" selected="false" layer="16" x="-26.995541" y="-188.976378" color="4243584" usercolor="false"/>
+	<connector id="16" selected="false" layer="16" x="5.200104" y="62.957028" slider="true" color="12599551" usercolor="false">
+		<slidelimit id="3"/>
+		<slidelimit id="14"/>
+	</connector>
+	<connector id="3" selected="false" layer="16" x="9.229606" y="94.488189" draw="true" color="16711808" usercolor="false"/>
+	<connector id="9" selected="false" layer="16" x="164.709606" y="140.318740" color="13123282" usercolor="false"/>
+	<connector id="10" selected="false" layer="16" x="-316.801102" y="-869.291339" draw="true" color="12615935" usercolor="false"/>
+	<connector id="4" selected="false" layer="16" x="-340.157480" y="282.541654" draw="true" color="6854344" usercolor="false"/>
+	<Link id="3" selected="false" layer="16" linesize="1" actuator="true" startoffset="0.000000" throw="72.899634" cpm="15.000000" shapetype="hull" color="16711808" usercolor="false">
+		<connector id="6"/>
+		<connector id="12"/>
+	</Link>
+	<Link id="1" selected="false" layer="16" linesize="1" shapetype="hull" color="12632064" usercolor="false">
+		<connector id="13"/>
+		<connector id="14"/>
+		<connector id="0"/>
+	</Link>
+	<Link id="0" selected="false" layer="16" linesize="1" shapetype="hull" color="16711680" usercolor="false">
+		<connector id="16"/>
+		<connector id="12"/>
+		<connector id="13"/>
+	</Link>
+	<Link id="2" selected="false" layer="16" linesize="1" shapetype="hull" color="32768" usercolor="false">
+		<connector id="3"/>
+		<connector id="14"/>
+	</Link>
+	<Link id="4" selected="false" layer="16" linesize="1" shapetype="hull" color="6854344" usercolor="false">
+		<connector id="9"/>
+		<connector id="14"/>
+		<connector id="3"/>
+	</Link>
+	<Link id="5" selected="false" layer="16" linesize="1" shapetype="hull" color="11012476" usercolor="false">
+		<connector id="10"/>
+		<connector id="9"/>
+		<connector id="14"/>
+	</Link>
+	<Link id="6" selected="false" layer="16" linesize="1" shapetype="hull" color="16744448" usercolor="false">
+		<connector id="4"/>
+		<connector id="9"/>
+		<connector id="3"/>
+	</Link>
+	<selected>
+		<connector id="13"/>
+	</selected>
+	<background></background>
+</linkage2>
